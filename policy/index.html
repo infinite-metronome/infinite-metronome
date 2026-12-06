@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title data-i18n="page.title">Infinite Metronome</title>
+  <link rel="apple-touch-icon" href="../icons/icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="../icons/icon-96x96.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="../icons/icon-512x512.png">
+  <link rel="stylesheet" href="../site-shell.css">
+  <link rel="stylesheet" href="./policy.css">
+</head>
+<body class="static-page" data-theme="mint" data-lang="fa">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+  </div>
+    <header class="topbar">
+    <div class="wrap">
+      <div class="topbar-row">
+        <div class="topbar-left">
+          <button id="menuBtn" class="icon-btn glass" type="button" aria-label="menu" aria-expanded="false" aria-controls="drawer"><span class="icon" aria-hidden="true"><span class="hamburger-lines"><span></span><span></span><span></span></span></span></button>
+          <div class="logo-slot" aria-label="logo slot">
+            <img class="logo-img" src="../icons/icon-96x96.png" alt="Infinite Metronome" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div id="backdrop" class="backdrop" data-open="false" aria-hidden="true"></div>
+  <aside id="drawer" class="drawer glass" hidden aria-hidden="true">
+    <div class="drawer__head"><div class="drawer__controls"><button class="icon-btn ghost theme-toggle" type="button" aria-label="theme toggle" data-theme-toggle><span class="theme-toggle__icon theme-toggle__moon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12.5 3.1a7.9 7.9 0 1 0 8.4 11.9A8.5 8.5 0 0 1 12.5 3.1Z" stroke="currentColor" stroke-width="1.6"/></svg></span><span class="theme-toggle__icon theme-toggle__sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.6"/><path d="M12 2v2.5M12 19.5V22M4.5 12H2M22 12h-2.5M5.8 5.8 4 4M20 20l-1.8-1.8M5.8 18.2 4 20M20 4l-1.8 1.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span></button><select class="lang-select" data-lang-select data-i18n="lang.label" data-i18n-attr="aria-label" data-i18n-skip-text="true"><option value="fa" data-i18n="lang.fa">فارسی</option><option value="en" data-i18n="lang.en">English</option></select></div><button id="drawerClose" class="icon-btn ghost drawer__close" type="button" aria-label="close menu" data-i18n="nav.close" data-i18n-attr="aria-label" data-i18n-skip-text="true"><span class="icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" x="0" y="0" viewBox="0 0 348.333 348.334" style="enable-background:new 0 0 512 512" xml:space="preserve" class="">
+            <g><path d="M336.559 68.611 231.016 174.165l105.543 105.549c15.699 15.705 15.699 41.145 0 56.85-7.844 7.844-18.128 11.769-28.407 11.769-10.296 0-20.581-3.919-28.419-11.769L174.167 231.003 68.609 336.563c-7.843 7.844-18.128 11.769-28.416 11.769-10.285 0-20.563-3.919-28.413-11.769-15.699-15.698-15.699-41.139 0-56.85l105.54-105.549L11.774 68.611c-15.699-15.699-15.699-41.145 0-56.844 15.696-15.687 41.127-15.687 56.829 0l105.563 105.554L279.721 11.767c15.705-15.687 41.139-15.687 56.832 0 15.705 15.699 15.705 41.145.006 56.844z" fill="#000000" opacity="1" data-original="#000000" class=""></path></g>
+          </svg></span></button></div>
+        <nav class="drawer__nav" aria-label="menu">
+      <a class="drawer__item" href="../">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5a.5.5 0 0 1-.5-.5v-3a2 2 0 0 0-2-2h-1a2 2 0 0 0-2 2v3a.5.5 0 0 1-.5.5H5a1 1 0 0 1-1-1Z"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.home"></span>
+        </span>
+      </a>
+
+      <a class="drawer__item drawer__item--download" href="https://github.com/infinite-metronome/infinite-metronome/releases/latest/download/InfiniteMetronome.apk">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 19h14"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.download">دانلود اپ</span>
+        </span>
+      </a>
+
+      <a class="drawer__item" href="../learns/">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5.5h9a3.5 3.5 0 0 1 3.5 3.5v10H9A4 4 0 0 0 5 15V5.5Z"/><path d="M9 5.5V19"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.learns"></span>
+        </span>
+      </a>
+      <a class="drawer__item" href="../policy/" aria-current="page">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 5.5v6.5c0 4 3.4 6.4 7 9 3.6-2.6 7-5 7-9V5.5Z"/><path d="M9.5 12.5 11 14l3.5-3.5"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.policy"></span>
+        </span>
+      </a>
+      <a class="drawer__item" href="../about/">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 9v6"/><circle cx="12" cy="6.5" r=".8"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.about"></span>
+        </span>
+      </a>
+    </nav>
+  </aside>
+<main class="static-page__main wrap page-main">
+    <section class="page-section static-page__hero">
+      <h1 data-i18n="hero.title"></h1>
+      <p data-i18n="hero.body"></p>
+    </section>
+
+    <section class="page-section terms-grid">
+      <article class="term-card">
+        <div class="term-card__head">
+          <span class="term-card__index">01</span>
+          <h2 data-i18n="terms.service.title"></h2>
+        </div>
+        <p data-i18n="terms.service.body1"></p>
+        <p data-i18n="terms.service.body2"></p>
+      </article>
+
+      <article class="term-card">
+        <div class="term-card__head">
+          <span class="term-card__index">02</span>
+          <h2 data-i18n="terms.account.title"></h2>
+        </div>
+        <p data-i18n="terms.account.body"></p>
+        <ul class="static-page__list">
+          <li class="static-page__list-item" data-i18n="terms.account.item1"></li>
+          <li class="static-page__list-item" data-i18n="terms.account.item2"></li>
+          <li class="static-page__list-item" data-i18n="terms.account.item3"></li>
+        </ul>
+      </article>
+
+      <article class="term-card">
+        <div class="term-card__head">
+          <span class="term-card__index">03</span>
+          <h2 data-i18n="terms.subscription.title"></h2>
+        </div>
+        <p data-i18n="terms.subscription.body"></p>
+        <p data-i18n="terms.subscription.note"></p>
+      </article>
+
+      <article class="term-card">
+        <div class="term-card__head">
+          <span class="term-card__index">04</span>
+          <h2 data-i18n="terms.security.title"></h2>
+        </div>
+        <p data-i18n="terms.security.body1"></p>
+        <p data-i18n="terms.security.body2"></p>
+      </article>
+
+      <article class="term-card">
+        <div class="term-card__head">
+          <span class="term-card__index">05</span>
+          <h2 data-i18n="terms.usage.title"></h2>
+        </div>
+        <p data-i18n="terms.usage.body"></p>
+      </article>
+
+      <article class="term-card">
+        <div class="term-card__head">
+          <span class="term-card__index">06</span>
+          <h2 data-i18n="terms.ip.title"></h2>
+        </div>
+        <p data-i18n="terms.ip.body"></p>
+      </article>
+
+      <article class="term-card">
+        <div class="term-card__head">
+          <span class="term-card__index">07</span>
+          <h2 data-i18n="terms.liability.title"></h2>
+        </div>
+        <p data-i18n="terms.liability.body1"></p>
+        <p data-i18n="terms.liability.body2"></p>
+      </article>
+
+      <article class="term-card">
+        <div class="term-card__head">
+          <span class="term-card__index">08</span>
+          <h2 data-i18n="terms.changes.title"></h2>
+        </div>
+        <p data-i18n="terms.changes.body"></p>
+      </article>
+
+      <article class="term-card">
+        <div class="term-card__head">
+          <span class="term-card__index">09</span>
+          <h2 data-i18n="terms.contact.title"></h2>
+        </div>
+        <p data-i18n="terms.contact.body"></p>
+        <a class="term-card__link" href="mailto:legal@studioinfinity.com">legal@studioinfinity.com</a>
+      </article>
+
+      <article class="term-card term-card--full">
+        <div class="term-card__head">
+          <span class="term-card__index">10</span>
+          <h2 data-i18n="terms.acceptance.title"></h2>
+        </div>
+        <p data-i18n="terms.acceptance.body"></p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="static-page__footer wrap page-section" data-i18n="footer.note"></footer>
+
+  <script>
+    window.PAGE_STRINGS = {
+      fa: {
+        'page.title': 'قوانین و مقررات',
+        'hero.title': 'قوانین و مقررات استفاده از خدمات StudioInfinity',
+        'hero.body': 'به StudioInfinity و اپلیکیشن Infinite Metronome خوش آمدید. استفاده از خدمات ما به معنای پذیرش شرایط زیر است.',
+        'terms.service.title': 'معرفی خدمات',
+        'terms.service.body1': 'StudioInfinity مجموعه‌ای از ابزارهای موسیقی شامل مترونوم پیشرفته، تیونر، ماشین‌حساب موسیقی و ابزارهای مرتبط را ارائه می‌دهد که بر اساس تئوری موسیقی بین‌المللی و تئوری موسیقی ایرانی طراحی شده‌اند.',
+        'terms.service.body2': 'امکانات هر یک از پلن‌های رایگان، پلاس و اینفینیت به‌طور کامل در صفحه معرفی پلن‌ها و صفحه پرداخت توضیح داده شده است.',
+        'terms.account.title': 'حساب کاربری',
+        'terms.account.body': 'برای استفاده از برخی قابلیت‌ها، ایجاد حساب کاربری ضروری است. کاربران متعهد می‌شوند اطلاعات صحیح و به‌روز شامل ایمیل، نام، شماره تماس و تاریخ تولد را ثبت نمایند. این اطلاعات صرفاً برای ارائه بهتر خدمات استفاده می‌شود.',
+        'terms.account.item1': 'ایجاد حساب‌های جعلی یا تکراری مجاز نیست.',
+        'terms.account.item2': 'استفاده همزمان از یک حساب در چند دستگاه مجاز نمی‌باشد.',
+        'terms.account.item3': 'در صورت مشاهده فعالیت غیرعادی، امکان محدودسازی یا مسدودسازی حساب وجود دارد.',
+        'terms.subscription.title': 'اشتراک و پرداخت',
+        'terms.subscription.body': 'سرویس دارای سه سطح استفاده (رایگان، پلاس و اینفینیت) است و کاربران می‌توانند در هر زمان پلن خود را ارتقا دهند.',
+        'terms.subscription.note': 'تمامی پرداخت‌ها نهایی بوده و امکان بازگشت وجه وجود ندارد؛ بنابراین پیش از خرید، لطفاً مشخصات هر پلن را به‌دقت بررسی فرمایید.',
+        'terms.security.title': 'امنیت اطلاعات',
+        'terms.security.body1': 'ما از زیرساخت‌های ایمن و استاندارد برای نگهداری اطلاعات کاربران استفاده می‌کنیم و حفاظت از داده‌ها را با بالاترین استانداردهای فنی انجام می‌دهیم.',
+        'terms.security.body2': 'در عین حال، حفظ امنیت دستگاه کاربر، اطلاعات ورود و جلوگیری از دسترسی افراد دیگر به حساب کاربری بر عهده خود کاربر است.',
+        'terms.usage.title': 'استفاده صحیح از سرویس',
+        'terms.usage.body': 'کاربران متعهد می‌شوند از سرویس در چارچوب قوانین مربوطه استفاده کرده و از هرگونه تلاش برای سوءاستفاده، ایجاد اختلال، نفوذ یا استفاده غیرمجاز خودداری نمایند.',
+        'terms.ip.title': 'مالکیت معنوی',
+        'terms.ip.body': 'تمامی نرم‌افزارها، طراحی‌ها، الگوریتم‌ها، نام‌ها و محتوای ارائه‌شده متعلق به StudioInfinity است و هرگونه استفاده تجاری، کپی‌برداری یا انتشار بدون مجوز کتبی مجاز نیست.',
+        'terms.liability.title': 'محدودیت مسئولیت',
+        'terms.liability.body1': 'ما تلاش می‌کنیم خدمات پایدار و بدون اختلال ارائه دهیم، با این حال ممکن است در شرایط خاص اختلالات فنی یا اینترنتی خارج از کنترل ما رخ دهد.',
+        'terms.liability.body2': 'مسئولیت استفاده از ابزارهای ارائه‌شده در تمرین، آموزش یا اجراهای حرفه‌ای بر عهده کاربر می‌باشد.',
+        'terms.changes.title': 'تغییرات خدمات',
+        'terms.changes.body': 'برای بهبود مداوم سرویس، ممکن است قابلیت‌ها، پلن‌ها یا شرایط استفاده در طول زمان به‌روزرسانی شوند. ادامه استفاده از خدمات به منزله پذیرش نسخه جدید قوانین خواهد بود.',
+        'terms.contact.title': 'تماس با ما',
+        'terms.contact.body': 'در صورت وجود هرگونه سوال یا درخواست، می‌توانید از طریق ایمیل زیر با ما در ارتباط باشید:',
+        'terms.acceptance.title': 'پذیرش شرایط',
+        'terms.acceptance.body': 'با ایجاد حساب کاربری یا استفاده از خدمات StudioInfinity، شما تأیید می‌کنید که این قوانین را مطالعه کرده و با آن موافق هستید.',
+        'footer.note': 'استفاده از خدمات StudioInfinity به معنای پذیرش قوانین و مقررات فوق است.',
+        'nav.close': 'بستن منو',
+        'nav.brand': 'اینفینیت مترونوم'
+      },
+      en: {
+        'page.title': 'Terms & Conditions',
+        'hero.title': 'Terms & conditions for StudioInfinity services',
+        'hero.body': 'Welcome to StudioInfinity and the Infinite Metronome app. Using our services means you accept the terms below.',
+        'terms.service.title': 'Service overview',
+        'terms.service.body1': 'StudioInfinity offers a suite of music tools including an advanced metronome, tuner, music calculator, and related utilities designed with international and Iranian music theory in mind.',
+        'terms.service.body2': 'Details for the Free, Plus, and Infinite plans are fully described on the plan introduction and payment pages.',
+        'terms.account.title': 'User account',
+        'terms.account.body': 'Some features require an account. Users agree to provide accurate, up-to-date information including email, name, phone number, and date of birth. This data is used only to deliver better services.',
+        'terms.account.item1': 'Creating fake or duplicate accounts is not allowed.',
+        'terms.account.item2': 'Using the same account simultaneously on multiple devices is not allowed.',
+        'terms.account.item3': 'Suspicious activity may result in limited access or account suspension.',
+        'terms.subscription.title': 'Subscription & payments',
+        'terms.subscription.body': 'The service has three usage levels (Free, Plus, and Infinite), and users can upgrade their plan at any time.',
+        'terms.subscription.note': 'All payments are final and non-refundable, so please review each plan carefully before purchasing.',
+        'terms.security.title': 'Data security',
+        'terms.security.body1': 'We use secure, standard infrastructure to store user data and protect it with high technical standards.',
+        'terms.security.body2': 'Users are responsible for protecting their devices, login information, and preventing unauthorized access to their accounts.',
+        'terms.usage.title': 'Proper use of the service',
+        'terms.usage.body': 'Users agree to use the service within applicable laws and avoid any attempts to misuse, disrupt, intrude, or access the service without authorization.',
+        'terms.ip.title': 'Intellectual property',
+        'terms.ip.body': 'All software, designs, algorithms, names, and content are owned by StudioInfinity. Commercial use, copying, or distribution without written permission is prohibited.',
+        'terms.liability.title': 'Limitation of liability',
+        'terms.liability.body1': 'We strive to provide stable, uninterrupted services, but technical or internet issues beyond our control may occur.',
+        'terms.liability.body2': 'Users are responsible for applying the provided tools in practice, teaching, or professional performances.',
+        'terms.changes.title': 'Service changes',
+        'terms.changes.body': 'To continuously improve the service, features, plans, or terms may be updated over time. Continued use means acceptance of the latest terms.',
+        'terms.contact.title': 'Contact us',
+        'terms.contact.body': 'If you have any questions or requests, reach out via the email below:',
+        'terms.acceptance.title': 'Acceptance of terms',
+        'terms.acceptance.body': 'By creating an account or using StudioInfinity services, you confirm that you have read and agreed to these terms.',
+        'footer.note': 'Using StudioInfinity services means you accept the terms above.',
+        'nav.close': 'Close menu',
+        'nav.brand': 'Infinite Metronome'
+      }
+    };
+  </script>
+  <script src="../site-shell.js"></script>
+</body>
+</html>

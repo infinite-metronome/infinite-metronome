@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /testhome/
+
+Sitemap: https://infinitemetronome.site/sitemap.xml

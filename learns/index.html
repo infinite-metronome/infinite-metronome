@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="page.title">Infinite Metronome | آموزش‌ها</title>
+  <meta name="description" content="آموزش موسیقی و تئوری موسیقی در اینفینیت مترونم؛ از ریتم، تمپو، نت و سکوت، میزان و کسر میزان تا آکسان، گام، آکورد، هارمونی، سلفژ، پلی‌ریتم و نت‌نویسی.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+  <link rel="canonical" href="https://infinitemetronome.site/learns/" />
+  <link rel="apple-touch-icon" href="../icons/icon-192x192.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="../icons/icon-96x96.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="../icons/icon-512x512.png" />
+  <link rel="stylesheet" href="../site-shell.css" />
+  <link rel="stylesheet" href="learns.css" />
+</head>
+<body data-theme="mint" data-lang="fa">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="topbar-row">
+        <div class="topbar-left">
+          <button id="menuBtn" class="icon-btn glass" type="button" aria-label="menu" aria-expanded="false" aria-controls="drawer"><span class="icon" aria-hidden="true"><span class="hamburger-lines"><span></span><span></span><span></span></span></span></button>
+          <div class="logo-slot" aria-label="logo slot">
+            <img class="logo-img" src="../icons/icon-96x96.png" alt="Infinite Metronome" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div id="backdrop" class="backdrop" data-open="false" aria-hidden="true"></div>
+  <aside id="drawer" class="drawer glass" hidden aria-hidden="true">
+    <div class="drawer__head"><div class="drawer__controls"><button class="icon-btn ghost theme-toggle" type="button" aria-label="theme toggle" data-theme-toggle><span class="theme-toggle__icon theme-toggle__moon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12.5 3.1a7.9 7.9 0 1 0 8.4 11.9A8.5 8.5 0 0 1 12.5 3.1Z" stroke="currentColor" stroke-width="1.6"/></svg></span><span class="theme-toggle__icon theme-toggle__sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.6"/><path d="M12 2v2.5M12 19.5V22M4.5 12H2M22 12h-2.5M5.8 5.8 4 4M20 20l-1.8-1.8M5.8 18.2 4 20M20 4l-1.8 1.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span></button><select class="lang-select" data-lang-select data-i18n="lang.label" data-i18n-attr="aria-label" data-i18n-skip-text="true"><option value="fa" data-i18n="lang.fa">فارسی</option><option value="en" data-i18n="lang.en">English</option></select></div><button id="drawerClose" class="icon-btn ghost drawer__close" type="button" aria-label="close menu" data-i18n="nav.close" data-i18n-attr="aria-label" data-i18n-skip-text="true"><span class="icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" x="0" y="0" viewBox="0 0 348.333 348.334" style="enable-background:new 0 0 512 512" xml:space="preserve" class="">
+            <g><path d="M336.559 68.611 231.016 174.165l105.543 105.549c15.699 15.705 15.699 41.145 0 56.85-7.844 7.844-18.128 11.769-28.407 11.769-10.296 0-20.581-3.919-28.419-11.769L174.167 231.003 68.609 336.563c-7.843 7.844-18.128 11.769-28.416 11.769-10.285 0-20.563-3.919-28.413-11.769-15.699-15.698-15.699-41.139 0-56.85l105.54-105.549L11.774 68.611c-15.699-15.699-15.699-41.145 0-56.844 15.696-15.687 41.127-15.687 56.829 0l105.563 105.554L279.721 11.767c15.705-15.687 41.139-15.687 56.832 0 15.705 15.699 15.705 41.145.006 56.844z" fill="#000000" opacity="1" data-original="#000000" class=""></path></g>
+          </svg></span></button></div>
+        <nav class="drawer__nav" aria-label="menu">
+      <a class="drawer__item" href="../">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5a.5.5 0 0 1-.5-.5v-3a2 2 0 0 0-2-2h-1a2 2 0 0 0-2 2v3a.5.5 0 0 1-.5.5H5a1 1 0 0 1-1-1Z"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.home"></span>
+        </span>
+      </a>
+
+      <a class="drawer__item drawer__item--download" href="https://github.com/infinite-metronome/infinite-metronome/releases/latest/download/InfiniteMetronome.apk">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 19h14"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.download">دانلود اپ</span>
+        </span>
+      </a>
+
+      <a class="drawer__item" href="../learns/" aria-current="page">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5.5h9a3.5 3.5 0 0 1 3.5 3.5v10H9A4 4 0 0 0 5 15V5.5Z"/><path d="M9 5.5V19"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.learns"></span>
+        </span>
+      </a>
+      <a class="drawer__item" href="../policy/">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 5.5v6.5c0 4 3.4 6.4 7 9 3.6-2.6 7-5 7-9V5.5Z"/><path d="M9.5 12.5 11 14l3.5-3.5"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.policy"></span>
+        </span>
+      </a>
+      <a class="drawer__item" href="../about/">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 9v6"/><circle cx="12" cy="6.5" r=".8"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.about"></span>
+        </span>
+      </a>
+    </nav>
+  </aside>
+
+  <main class="wrap page-main">
+    <section class="page-section intro">
+      <p class="eyebrow" data-i18n="hero.badge">مسیر یادگیری</p>
+      <h1 data-i18n="hero.title">آموزش موسیقی، تئوری موسیقی، مترونم و نت‌نویسی</h1>
+      <p class="lead" data-i18n="hero.lead">آموزش مرحله‌به‌مرحله ریتم، تمپو، میزان و کسر میزان، آکسان‌بندی، پلی‌ریتم، کوک ساز و تیونر، نت‌نویسی و مفاهیم تئوری موسیقی را در این بخش دنبال کنید.</p>
+      <div class="pill-row">
+        <span class="pill" data-i18n="hero.pill1">آموزش دو زبانه</span>
+        <span class="pill" data-i18n="hero.pill2">تمرین مستقیم در اپ</span>
+        <span class="pill" data-i18n="hero.pill3">راهنمای شروع سریع</span>
+      </div>
+    </section>
+
+    <section class="page-section lesson-grid">
+      <article class="lesson-card">
+        <div class="lesson-card__header">
+          <h2 data-i18n="lessons.metronome.title">آموزش مترونم، تیونر و ریتم</h2>
+          <span class="badge" data-i18n="lessons.metronome.badge">ریتم و تمپو</span>
+        </div>
+        <p data-i18n="lessons.metronome.body">کار با مترونم پیشرفته، BPM، کسر میزان، آکسان، پلی‌ریتم، پلی‌متر، تیونر و ماشین حساب موسیقی را یاد بگیرید.</p>
+        <a class="link" href="https://github.com/infinite-metronome/infinite-metronome/releases/latest/download/InfiniteMetronome.apk" data-i18n="lessons.metronome.link">شروع آموزش مترونم</a>
+      </article>
+      <article class="lesson-card">
+        <div class="lesson-card__header">
+          <h2 data-i18n="lessons.notation.title">آموزش نت‌نویسی و فیگور ریتمیک</h2>
+          <span class="badge" data-i18n="lessons.notation.badge">نوشتن و صفحه‌بندی</span>
+        </div>
+        <p data-i18n="lessons.notation.body">ساخت نت، سکوت، میزان، فیگور ریتمیک و صفحه‌بندی موسیقی را گام‌به‌گام در ابزار نت‌نویسی تمرین کنید.</p>
+        <a class="link" href="https://github.com/infinite-metronome/infinite-metronome/releases/latest/download/InfiniteMetronome.apk" data-i18n="lessons.notation.link">شروع آموزش نت‌نویسی</a>
+      </article>
+    </section>
+  </main>
+
+  <script>
+    window.PAGE_STRINGS = {
+      fa: {
+        'page.title': 'آموزش موسیقی و تئوری موسیقی | اینفینیت مترونوم',
+        'hero.badge': 'مسیر یادگیری',
+        'hero.title': 'آموزش موسیقی، تئوری موسیقی، مترونم و نت‌نویسی',
+        'hero.lead': 'آموزش مرحله‌به‌مرحله ریتم، تمپو، میزان و کسر میزان، آکسان‌بندی، پلی‌ریتم، کوک ساز و تیونر، نت‌نویسی و مفاهیم تئوری موسیقی را در این بخش دنبال کنید.',
+        'hero.pill1': 'ویدیو و متن به‌صورت دو زبانه',
+        'hero.pill2': 'لینک مستقیم به اپ وب',
+        'hero.pill3': 'راهنمای شروع سریع',
+        'lessons.metronome.title': 'آموزش مترونم، تیونر و ریتم',
+        'lessons.metronome.badge': 'ریتم و تمپو',
+        'lessons.metronome.body': 'کار با مترونم پیشرفته، BPM، کسر میزان، آکسان، پلی‌ریتم، پلی‌متر، تیونر و ماشین حساب موسیقی را یاد بگیرید.',
+        'lessons.metronome.link': 'شروع آموزش مترونوم',
+        'lessons.notation.title': 'آموزش نت‌نویسی و فیگور ریتمیک',
+        'lessons.notation.badge': 'نوشتن و صفحه‌بندی',
+        'lessons.notation.body': 'ساخت نت، سکوت، میزان، فیگور ریتمیک و صفحه‌بندی موسیقی را گام‌به‌گام در ابزار نت‌نویسی تمرین کنید.',
+        'lessons.notation.link': 'شروع آموزش نت‌نویسی',
+        'lessons.account.title': 'اکانت و پرداخت',
+        'lessons.account.badge': 'حساب کاربری',
+        'lessons.account.body': 'نحوه ساخت حساب، مدیریت اشتراک و فعال‌سازی دسترسی تمرینی در همه دستگاه‌ها.',
+        'lessons.account.link': 'مشاهده راهنما'
+      },
+      en: {
+        'page.title': 'Music Theory and Music Tutorials | Infinite Metronome',
+        'hero.badge': 'Learning path',
+        'hero.title': 'Music theory, rhythm, metronome, tuner, and notation tutorials',
+        'hero.lead': 'Learn rhythm, tempo, time signatures, accents, polyrhythm, instrument tuning, music notation, and core music theory through step-by-step guides.',
+        'hero.pill1': 'Bilingual video & text',
+        'hero.pill2': 'Direct links into the web apps',
+        'hero.pill3': 'Fast start checklists',
+        'lessons.metronome.title': 'Metronome, tuner, and rhythm',
+        'lessons.metronome.badge': 'Rhythm & tempo',
+        'lessons.metronome.body': 'Learn the player, polyrhythm tools, tuner, and rhythm calculator inside the web metronome.',
+        'lessons.metronome.link': 'Start the metronome guide',
+        'lessons.notation.title': 'Music notation and rhythmic figures',
+        'lessons.notation.badge': 'Writing & layout',
+        'lessons.notation.body': 'Step through notation editing, page layouts, and pattern management inside the composer.',
+        'lessons.notation.link': 'Start the notation guide',
+        'lessons.account.title': 'Account & billing',
+        'lessons.account.badge': 'User access',
+        'lessons.account.body': 'How to create an account, manage subscriptions, and activate practice access on every device.',
+        'lessons.account.link': 'Open the help guide'
+      }
+    };
+  </script>
+  <script src="../site-shell.js"></script>
+</body>
+</html>

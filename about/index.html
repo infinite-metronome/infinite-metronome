@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="page.title">درباره Infinite Metronome | ابزارهای آنلاین موسیقی</title>
+  <meta name="description" content="درباره اینفینیت مترونم؛ مجموعه یکپارچه ابزارهای آنلاین تمرین موسیقی شامل مترونم، تیونر، پلی‌ریتم، پلی‌متر، ماشین حساب موسیقی و نت‌نویسی.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+  <link rel="canonical" href="https://infinitemetronome.site/about/">
+  <link rel="apple-touch-icon" href="../icons/icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="../icons/icon-96x96.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="../icons/icon-512x512.png">
+  <link rel="stylesheet" href="../site-shell.css">
+  <link rel="stylesheet" href="about.css">
+</head>
+<body data-theme="mint" data-lang="fa">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="topbar-row">
+        <div class="topbar-left">
+          <button id="menuBtn" class="icon-btn glass" type="button" aria-label="menu" aria-expanded="false" aria-controls="drawer"><span class="icon" aria-hidden="true"><span class="hamburger-lines"><span></span><span></span><span></span></span></span></button>
+          <div class="logo-slot" aria-label="logo slot">
+            <img class="logo-img" src="../icons/icon-96x96.png" alt="Infinite Metronome" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div id="backdrop" class="backdrop" data-open="false" aria-hidden="true"></div>
+  <aside id="drawer" class="drawer glass" hidden aria-hidden="true">
+    <div class="drawer__head"><div class="drawer__controls"><button class="icon-btn ghost theme-toggle" type="button" aria-label="theme toggle" data-theme-toggle><span class="theme-toggle__icon theme-toggle__moon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12.5 3.1a7.9 7.9 0 1 0 8.4 11.9A8.5 8.5 0 0 1 12.5 3.1Z" stroke="currentColor" stroke-width="1.6"/></svg></span><span class="theme-toggle__icon theme-toggle__sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.6"/><path d="M12 2v2.5M12 19.5V22M4.5 12H2M22 12h-2.5M5.8 5.8 4 4M20 20l-1.8-1.8M5.8 18.2 4 20M20 4l-1.8 1.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span></button><select class="lang-select" data-lang-select data-i18n="lang.label" data-i18n-attr="aria-label" data-i18n-skip-text="true"><option value="fa" data-i18n="lang.fa">فارسی</option><option value="en" data-i18n="lang.en">English</option></select></div><button id="drawerClose" class="icon-btn ghost drawer__close" type="button" aria-label="close menu" data-i18n="nav.close" data-i18n-attr="aria-label" data-i18n-skip-text="true"><span class="icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" x="0" y="0" viewBox="0 0 348.333 348.334" style="enable-background:new 0 0 512 512" xml:space="preserve" class="">
+            <g><path d="M336.559 68.611 231.016 174.165l105.543 105.549c15.699 15.705 15.699 41.145 0 56.85-7.844 7.844-18.128 11.769-28.407 11.769-10.296 0-20.581-3.919-28.419-11.769L174.167 231.003 68.609 336.563c-7.843 7.844-18.128 11.769-28.416 11.769-10.285 0-20.563-3.919-28.413-11.769-15.699-15.698-15.699-41.139 0-56.85l105.54-105.549L11.774 68.611c-15.699-15.699-15.699-41.145 0-56.844 15.696-15.687 41.127-15.687 56.829 0l105.563 105.554L279.721 11.767c15.705-15.687 41.139-15.687 56.832 0 15.705 15.699 15.705 41.145.006 56.844z" fill="#000000" opacity="1" data-original="#000000" class=""></path></g>
+          </svg></span></button></div>
+        <nav class="drawer__nav" aria-label="menu">
+      <a class="drawer__item" href="../">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5a.5.5 0 0 1-.5-.5v-3a2 2 0 0 0-2-2h-1a2 2 0 0 0-2 2v3a.5.5 0 0 1-.5.5H5a1 1 0 0 1-1-1Z"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.home"></span>
+        </span>
+      </a>
+
+      <a class="drawer__item drawer__item--download" href="https://github.com/infinite-metronome/infinite-metronome/releases/latest/download/InfiniteMetronome.apk">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 19h14"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.download">دانلود اپ</span>
+        </span>
+      </a>
+
+      <a class="drawer__item" href="../learns/">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5.5h9a3.5 3.5 0 0 1 3.5 3.5v10H9A4 4 0 0 0 5 15V5.5Z"/><path d="M9 5.5V19"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.learns"></span>
+        </span>
+      </a>
+      <a class="drawer__item" href="../policy/">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 5.5v6.5c0 4 3.4 6.4 7 9 3.6-2.6 7-5 7-9V5.5Z"/><path d="M9.5 12.5 11 14l3.5-3.5"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.policy"></span>
+        </span>
+      </a>
+      <a class="drawer__item" href="../about/" aria-current="page">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 9v6"/><circle cx="12" cy="6.5" r=".8"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.about"></span>
+        </span>
+      </a>
+    </nav>
+  </aside>
+
+  <main class="wrap page-main">
+    <section class="page-section about-hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero.badge"></p>
+        <h1 data-i18n="hero.title"></h1>
+        <p class="lead" data-i18n="hero.lead"></p>
+        <div class="hero-stats">
+          <div class="card glass">
+            <p class="stat" data-i18n="hero.stat1.title"></p>
+            <p class="muted" data-i18n="hero.stat1.body"></p>
+          </div>
+          <div class="card glass">
+            <p class="stat" data-i18n="hero.stat2.title"></p>
+            <p class="muted" data-i18n="hero.stat2.body"></p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-panel glass">
+        <p class="panel-title" data-i18n="hero.panel.title"></p>
+        <ul class="panel-list">
+          <li data-i18n="hero.panel.item1"></li>
+          <li data-i18n="hero.panel.item2"></li>
+          <li data-i18n="hero.panel.item3"></li>
+          <li data-i18n="hero.panel.item4"></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="page-section services">
+      <div class="section-head">
+        <h2 data-i18n="services.title"></h2>
+        <p class="section-lead" data-i18n="services.lead"></p>
+      </div>
+      <div class="grid">
+        <article class="service-card">
+          <div class="service-icon">01</div>
+          <h3 data-i18n="services.item1.title"></h3>
+          <p data-i18n="services.item1.body"></p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">02</div>
+          <h3 data-i18n="services.item2.title"></h3>
+          <p data-i18n="services.item2.body"></p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">03</div>
+          <h3 data-i18n="services.item3.title"></h3>
+          <p data-i18n="services.item3.body"></p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon">04</div>
+          <h3 data-i18n="services.item4.title"></h3>
+          <p data-i18n="services.item4.body"></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="page-section workflow">
+      <div class="section-head">
+        <h2 data-i18n="workflow.title"></h2>
+        <p class="section-lead" data-i18n="workflow.lead"></p>
+      </div>
+      <div class="workflow-steps">
+        <div class="workflow-card">
+          <span class="label" data-i18n="workflow.step1.label"></span>
+          <p data-i18n="workflow.step1.body"></p>
+        </div>
+        <div class="workflow-card">
+          <span class="label" data-i18n="workflow.step2.label"></span>
+          <p data-i18n="workflow.step2.body"></p>
+        </div>
+        <div class="workflow-card">
+          <span class="label" data-i18n="workflow.step3.label"></span>
+          <p data-i18n="workflow.step3.body"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section team">
+      <div class="section-head">
+        <h2 data-i18n="team.title"></h2>
+        <p class="section-lead" data-i18n="team.lead"></p>
+      </div>
+      <div class="team-carousel" data-carousel>
+        <div class="team-track">
+          <article class="team-card">
+            <div class="team-photo" aria-hidden="true"></div>
+            <p class="team-title" data-i18n="team.item1.title"></p>
+          </article>
+          <article class="team-card">
+            <div class="team-photo" aria-hidden="true"></div>
+            <p class="team-title" data-i18n="team.item2.title"></p>
+          </article>
+          <article class="team-card">
+            <div class="team-photo" aria-hidden="true"></div>
+            <p class="team-title" data-i18n="team.item3.title"></p>
+          </article>
+          <article class="team-card">
+            <div class="team-photo" aria-hidden="true"></div>
+            <p class="team-title" data-i18n="team.item4.title"></p>
+          </article>
+          <article class="team-card">
+            <div class="team-photo" aria-hidden="true"></div>
+            <p class="team-title" data-i18n="team.item5.title"></p>
+          </article>
+          <article class="team-card">
+            <div class="team-photo" aria-hidden="true"></div>
+            <p class="team-title" data-i18n="team.item6.title"></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <script>
+    window.PAGE_STRINGS = {
+      fa: {
+        'page.title': 'درباره اینفینیت مترونم | ابزارهای آنلاین موسیقی',
+        'hero.badge': 'درباره استودیو اینفینیت',
+        'hero.title': 'ما تجربه‌های دیجیتال هماهنگ با ریتم زندگی می‌سازیم',
+        'hero.lead': 'در اینفینیت استودیو، طراحی و توسعه اپلیکیشن‌های وب و موبایل را با تمرکز بر زیبایی، سرعت و تجربه کاربری یکپارچه انجام می‌دهیم تا هر محصول دقیق، قابل اعتماد و الهام‌بخش باشد.',
+        'hero.stat1.title': '+۱۵ پروژه فعال',
+        'hero.stat1.body': 'از طراحی محصول تا راه‌اندازی و بهینه‌سازی، کنار تیم‌ها می‌ایستیم.',
+        'hero.stat2.title': '۹۹٪ رضایت تیم‌ها',
+        'hero.stat2.body': 'پشتیبانی سریع، گزارش‌دهی شفاف و نگهداری مستمر.',
+        'hero.panel.title': 'در اینجا چه کار می‌کنیم؟',
+        'hero.panel.item1': 'تحلیل نیاز و طراحی مسیر کاربر با نگاه داده‌محور',
+        'hero.panel.item2': 'طراحی رابط کاربری و هویت بصری هماهنگ با برند',
+        'hero.panel.item3': 'توسعه وب اپ و اپلیکیشن موبایل با کیفیت بالا',
+        'hero.panel.item4': 'پشتیبانی، رشد محصول و بهینه‌سازی عملکرد',
+        'services.title': 'خدمات ما',
+        'services.lead': 'از ایده تا اجرا، همه‌چیز را به‌صورت یکپارچه و حرفه‌ای پیش می‌بریم.',
+        'services.item1.title': 'طراحی محصول و تجربه کاربری',
+        'services.item1.body': 'ساخت فلوهای کاربری، وایرفریم و طراحی‌های تعاملی که کاربر عاشقشان می‌شود.',
+        'services.item2.title': 'توسعه وب‌اپ و داشبورد',
+        'services.item2.body': 'پیاده‌سازی سریع، امن و مقیاس‌پذیر با تمرکز بر عملکرد.',
+        'services.item3.title': 'اپلیکیشن موبایل و PWA',
+        'services.item3.body': 'تجربه روان در اندروید، iOS و وب با یک هسته قدرتمند.',
+        'services.item4.title': 'برندسازی و تولید محتوای دیجیتال',
+        'services.item4.body': 'راهبری بصری، لحن محتوا و assets هماهنگ با هویت برند.',
+        'workflow.title': 'روش همکاری ما',
+        'workflow.lead': 'هر پروژه در سه گام روشن و قابل پیگیری جلو می‌رود.',
+        'workflow.step1.label': 'مرحله ۱',
+        'workflow.step1.body': 'کشف نیازها، هدف‌گذاری و تعریف KPIهای محصول.',
+        'workflow.step2.label': 'مرحله ۲',
+        'workflow.step2.body': 'طراحی، توسعه و تست مستمر با گزارش‌دهی هفتگی.',
+        'workflow.step3.label': 'مرحله ۳',
+        'workflow.step3.body': 'لانچ، مانیتورینگ و بهینه‌سازی براساس داده‌های واقعی.',
+        'team.title': 'تیم ما',
+        'team.lead': 'هر باکس نماینده یکی از نقش‌های کلیدی است؛ چرخش تیمی هماهنگ با ریتم پروژه‌ها.',
+        'team.item1.title': 'مدیر عامل ایلیا بکتاش',
+        'team.item2.title': 'دولوپر ایلیا بکتاش',
+        'team.item3.title': 'دیزاینر ایلیا بکتاش',
+        'team.item4.title': 'مدیر منابع انسانی ایلیا بکتاش',
+        'team.item5.title': 'مدیر فروش و بازاریابی ایلیا بکتاش',
+        'team.item6.title': 'پشتیبانی هوشنگ و همکاری جمعی از هوش مصنوعی‌ها',
+        'contact.title': 'راه‌های ارتباطی',
+        'contact.lead': 'برای شروع همکاری یا دریافت پشتیبانی، از مسیرهای زیر با ما در تماس باشید.',
+        'contact.office.title': 'آدرس و اطلاعات محل کار',
+        'contact.office.body': 'تهران، خیابان پاسداران، کوچه گل‌محمدی، پلاک ۱۲، طبقه ۳',
+        'contact.office.hours': 'شنبه تا چهارشنبه، ۹ تا ۱۸',
+        'contact.sales.title': 'ارتباط با واحد فروش',
+        'contact.sales.body': 'sale@infinite.studio | ۰۲۱-۹۱۰۰۰۰۱۱',
+        'contact.sales.meta': 'پاسخ‌گویی سریع برای مشاوره و برآورد پروژه',
+        'contact.support.title': 'ارتباط با واحد پشتیبانی',
+        'contact.support.body': 'support@infinite.studio | ۰۲۱-۹۱۰۰۰۰۲۲',
+        'contact.support.meta': 'پاسخ در کمتر از ۲ ساعت کاری',
+        'contact.social.title': 'شبکه‌های اجتماعی',
+        'contact.social.body': 'جدیدترین اخبار و نمونه‌کارها را در شبکه‌های اجتماعی ببینید.',
+        'contact.social.aria': 'لینک‌های شبکه‌های اجتماعی',
+        'contact.social.instagram': 'اینستاگرام',
+        'contact.social.youtube': 'یوتیوب',
+        'contact.social.telegram': 'تلگرام',
+        'contact.social.whatsapp': 'واتساپ',
+        'nav.close': 'بستن منو',
+        'nav.brand': 'اینفینیت مترونوم'
+      },
+      en: {
+        'page.title': 'About Infinite Metronome | Online Music Tools',
+        'hero.badge': 'About Infinite Studio',
+        'hero.title': 'We craft digital experiences aligned with real-life rhythm',
+        'hero.lead': 'At Infinite Studio, we design and build web and mobile apps with a focus on beauty, speed, and a unified user experience so every product feels precise, reliable, and inspiring.',
+        'hero.stat1.title': '15+ active projects',
+        'hero.stat1.body': 'From product design to launch and optimization, we stay alongside teams.',
+        'hero.stat2.title': '99% team satisfaction',
+        'hero.stat2.body': 'Fast support, transparent reporting, and continuous maintenance.',
+        'hero.panel.title': 'What do we do here?',
+        'hero.panel.item1': 'Requirement discovery and data-informed user journeys',
+        'hero.panel.item2': 'UI design and visual identity aligned with the brand',
+        'hero.panel.item3': 'High-quality web apps and mobile app development',
+        'hero.panel.item4': 'Support, product growth, and performance optimization',
+        'services.title': 'Our services',
+        'services.lead': 'We deliver everything end-to-end with a professional, cohesive process.',
+        'services.item1.title': 'Product & UX design',
+        'services.item1.body': 'User flows, wireframes, and interactive designs that delight.',
+        'services.item2.title': 'Web apps & dashboards',
+        'services.item2.body': 'Fast, secure, and scalable implementation with performance focus.',
+        'services.item3.title': 'Mobile apps & PWA',
+        'services.item3.body': 'Smooth experiences on Android, iOS, and web with one powerful core.',
+        'services.item4.title': 'Branding & digital content',
+        'services.item4.body': 'Visual direction, tone of voice, and assets aligned to the brand.',
+        'workflow.title': 'How we collaborate',
+        'workflow.lead': 'Every project moves forward in three transparent steps.',
+        'workflow.step1.label': 'Step 1',
+        'workflow.step1.body': 'Discover needs, align goals, and define product KPIs.',
+        'workflow.step2.label': 'Step 2',
+        'workflow.step2.body': 'Design, build, and test continuously with weekly reports.',
+        'workflow.step3.label': 'Step 3',
+        'workflow.step3.body': 'Launch, monitor, and optimize based on real data.',
+        'team.title': 'Our team',
+        'team.lead': 'Each box represents a key role, moving in sync with the project rhythm.',
+        'team.item1.title': 'CEO — Ilya Bektash',
+        'team.item2.title': 'Developer — Ilya Bektash',
+        'team.item3.title': 'Designer — Ilya Bektash',
+        'team.item4.title': 'HR Manager — Ilya Bektash',
+        'team.item5.title': 'Sales & Marketing — Ilya Bektash',
+        'team.item6.title': 'Support — Houshang with a collective of AI partners',
+        'contact.title': 'Get in touch',
+        'contact.lead': 'For collaboration or support, reach us through the channels below.',
+        'contact.office.title': 'Office location & info',
+        'contact.office.body': 'Tehran, Pasdaran St, Golmohammadi Alley, No. 12, Floor 3',
+        'contact.office.hours': 'Saturday to Wednesday, 9 AM – 6 PM',
+        'contact.sales.title': 'Sales team',
+        'contact.sales.body': 'sale@infinite.studio | +98 21 9100 0011',
+        'contact.sales.meta': 'Fast response for consultation and project estimates',
+        'contact.support.title': 'Support team',
+        'contact.support.body': 'support@infinite.studio | +98 21 9100 0022',
+        'contact.support.meta': 'Replies within 2 business hours',
+        'contact.social.title': 'Social media',
+        'contact.social.body': 'Follow our latest news and case studies online.',
+        'contact.social.aria': 'Social media links',
+        'contact.social.instagram': 'Instagram',
+        'contact.social.youtube': 'YouTube',
+        'contact.social.telegram': 'Telegram',
+        'contact.social.whatsapp': 'WhatsApp',
+        'nav.close': 'Close menu',
+        'nav.brand': 'Infinite Metronome'
+      }
+    };
+  </script>
+  <script>
+    const carousel = document.querySelector('[data-carousel]');
+    if (carousel) {
+      const track = carousel.querySelector('.team-track');
+      const cards = Array.from(track.children);
+      let index = 0;
+      let timer;
+
+      const update = () => {
+        const card = cards[0];
+        if (!card) return;
+        const gap = Number.parseFloat(getComputedStyle(track).gap || 0);
+        const cardWidth = card.getBoundingClientRect().width + gap;
+        const offset = cardWidth * index;
+        track.style.transform = `translateX(-${offset}px)`;
+        cards.forEach((item, idx) => {
+          item.classList.toggle('is-active', idx === index);
+          if (idx === index) {
+            item.classList.remove('flip');
+            void item.offsetWidth;
+            item.classList.add('flip');
+          }
+        });
+      };
+
+      const step = () => {
+        index = (index + 1) % cards.length;
+        update();
+      };
+
+      const start = () => {
+        update();
+        timer = setInterval(step, 3000);
+      };
+
+      const stop = () => {
+        clearInterval(timer);
+      };
+
+      start();
+      carousel.addEventListener('mouseenter', stop);
+      carousel.addEventListener('mouseleave', start);
+      window.addEventListener('resize', update);
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+          stop();
+        } else {
+          start();
+        }
+      });
+    }
+  </script>
+  <script src="../site-shell.js"></script>
+</body>
+</html>
