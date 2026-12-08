@@ -105,6 +105,7 @@
         'card3.li2': 'بازبینی کیفیت تمرین',
         'card3.li3': 'مناسب هدف‌گذاری بلندمدت',
         'card3.link': 'مشاهده گزارش‌ها →',
+        'plans.title': 'یک اپ، سه پلن', 'plans.sub': '۳ روز آزمایشی کامل، بعد رایگان یا اشتراک دلخواه.', 'plans.free': 'رایگان', 'plans.freeSub': 'مترونم پایه برای همیشه', 'plans.plus': 'پلاس', 'plans.plusSub': 'فیگور، ماشین‌حساب و پلی‌ریتم', 'plans.inf': 'اینفینیت', 'plans.infSub': 'همهٔ امکانات بدون محدودیت', 'plans.more': 'مشاهدهٔ قیمت‌ها و خرید',
         'final.title': 'هوشمند. دقیق. نامحدود‏.',
         'final.sub': 'بدون هیچ محدودیتی، ریتم درونت را آزاد کن و ایده‌هایت را زنده کن.',
         'final.cta1': 'ورود / ثبت‌نام',
@@ -318,6 +319,7 @@
         'card3.li2': 'Review practice quality',
         'card3.li3': 'Support long-term goals',
         'card3.link': 'View reports →',
+        'plans.title': 'One app, three plans', 'plans.sub': 'A full 3-day trial, then free or the plan you choose.', 'plans.free': 'Free', 'plans.freeSub': 'Basic metronome forever', 'plans.plus': 'Plus', 'plans.plusSub': 'Figures, calculator and polyrhythm', 'plans.inf': 'Infinite', 'plans.infSub': 'Everything, no limits', 'plans.more': 'See prices and buy',
         'final.title': 'Smart. Precise. Infinite.',
         'final.sub': 'Without limits, unlock your inner rhythm and bring your ideas to life.',
         'final.cta1': 'Sign in / Sign up',
@@ -2352,7 +2354,7 @@
       const dots = Array.from(main.querySelectorAll('[data-carousel-dot]'));
       dots.forEach((dot, index) => {
         const key = `home.v2.tabs.item${index + 1}`;
-        const label = t(key);
+        const label = ((window.PAGE_STRINGS||{})[document.body.dataset.lang||"fa"]||{})[key] || "";
         dot.setAttribute('data-home-v2-tab', '');
         dot.setAttribute('data-i18n', key);
         dot.setAttribute('data-i18n-skip-text', 'true');
@@ -2366,7 +2368,7 @@
     syncTabTitles(main) {
       const dots = Array.from(main.querySelectorAll('[data-carousel-dot]'));
       dots.forEach((dot, index) => {
-        const label = t(`home.v2.tabs.item${index + 1}`);
+        const label = ((window.PAGE_STRINGS||{})[document.body.dataset.lang||"fa"]||{})[`home.v2.tabs.item${index + 1}`] || "";
         dot.setAttribute('aria-label', label);
         dot.setAttribute('title', label);
         dot.textContent = '';

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title data-i18n="page.title">Infinite Metronome</title>
+  <link rel="apple-touch-icon" href="../icons/icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="../icons/icon-96x96.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="../icons/icon-512x512.png">
+  <link rel="stylesheet" href="../site-shell.css">
+  <link rel="stylesheet" href="./payment.css">
+</head>
+<body class="static-page" data-theme="mint" data-lang="fa">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+  </div>
+    <header class="topbar">
+    <div class="wrap">
+      <div class="topbar-row">
+        <div class="topbar-left">
+          <button id="menuBtn" class="icon-btn glass" type="button" aria-label="menu" aria-expanded="false" aria-controls="drawer"><span class="icon" aria-hidden="true"><span class="hamburger-lines"><span></span><span></span><span></span></span></span></button>
+          <div class="logo-slot" aria-label="logo slot">
+            <img class="logo-img" src="../icons/icon-96x96.png" alt="Infinite Metronome" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div id="backdrop" class="backdrop" data-open="false" aria-hidden="true"></div>
+  <aside id="drawer" class="drawer glass" hidden aria-hidden="true">
+    <div class="drawer__head"><div class="drawer__controls"><button class="icon-btn ghost theme-toggle" type="button" aria-label="theme toggle" data-theme-toggle><span class="theme-toggle__icon theme-toggle__moon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12.5 3.1a7.9 7.9 0 1 0 8.4 11.9A8.5 8.5 0 0 1 12.5 3.1Z" stroke="currentColor" stroke-width="1.6"/></svg></span><span class="theme-toggle__icon theme-toggle__sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.6"/><path d="M12 2v2.5M12 19.5V22M4.5 12H2M22 12h-2.5M5.8 5.8 4 4M20 20l-1.8-1.8M5.8 18.2 4 20M20 4l-1.8 1.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span></button><select class="lang-select" data-lang-select data-i18n="lang.label" data-i18n-attr="aria-label" data-i18n-skip-text="true"><option value="fa" data-i18n="lang.fa">فارسی</option><option value="en" data-i18n="lang.en">English</option></select></div><button id="drawerClose" class="icon-btn ghost drawer__close" type="button" aria-label="close menu" data-i18n="nav.close" data-i18n-attr="aria-label" data-i18n-skip-text="true"><span class="icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" x="0" y="0" viewBox="0 0 348.333 348.334" style="enable-background:new 0 0 512 512" xml:space="preserve" class="">
+            <g><path d="M336.559 68.611 231.016 174.165l105.543 105.549c15.699 15.705 15.699 41.145 0 56.85-7.844 7.844-18.128 11.769-28.407 11.769-10.296 0-20.581-3.919-28.419-11.769L174.167 231.003 68.609 336.563c-7.843 7.844-18.128 11.769-28.416 11.769-10.285 0-20.563-3.919-28.413-11.769-15.699-15.698-15.699-41.139 0-56.85l105.54-105.549L11.774 68.611c-15.699-15.699-15.699-41.145 0-56.844 15.696-15.687 41.127-15.687 56.829 0l105.563 105.554L279.721 11.767c15.705-15.687 41.139-15.687 56.832 0 15.705 15.699 15.705 41.145.006 56.844z" fill="#000000" opacity="1" data-original="#000000" class=""></path></g>
+          </svg></span></button></div>
+        <nav class="drawer__nav" aria-label="menu">
+      <a class="drawer__item" href="../">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5a.5.5 0 0 1-.5-.5v-3a2 2 0 0 0-2-2h-1a2 2 0 0 0-2 2v3a.5.5 0 0 1-.5.5H5a1 1 0 0 1-1-1Z"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.home"></span>
+        </span>
+      </a>
+
+      <a class="drawer__item drawer__item--download" href="https://github.com/infinite-metronome/infinite-metronome/releases/latest/download/InfiniteMetronome.apk">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 19h14"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.download">دانلود اپ</span>
+        </span>
+      </a>
+
+      <a class="drawer__item" href="../learns/">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5.5h9a3.5 3.5 0 0 1 3.5 3.5v10H9A4 4 0 0 0 5 15V5.5Z"/><path d="M9 5.5V19"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.learns"></span>
+        </span>
+      </a>
+      <a class="drawer__item" href="../payment/" aria-current="page">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18"/><path d="M7 15h4"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.payment"></span>
+        </span>
+      </a>
+      <a class="drawer__item" href="../policy/">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 5.5v6.5c0 4 3.4 6.4 7 9 3.6-2.6 7-5 7-9V5.5Z"/><path d="M9.5 12.5 11 14l3.5-3.5"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.policy"></span>
+        </span>
+      </a>
+      <a class="drawer__item" href="../about/">
+        <span class="drawer__content">
+          <span class="drawer__glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 9v6"/><circle cx="12" cy="6.5" r=".8"/></svg>
+          </span>
+          <span class="drawer__label" data-i18n="nav.about"></span>
+        </span>
+      </a>
+    </nav>
+  </aside>
+<main class="static-page__main wrap page-main pay">
+    <section class="page-section static-page__hero">
+      <h1 data-i18n="hero.title"></h1>
+      <p data-i18n="hero.body"></p>
+    </section>
+    <section class="page-section">
+      <div class="pay-period" role="radiogroup" aria-label="period">
+        <button type="button" data-m="1" data-i18n="p.m1"></button>
+        <button type="button" data-m="3"><span data-i18n="p.m3"></span> <small class="off" data-off="3"></small></button>
+        <button type="button" data-m="12"><span data-i18n="p.m12"></span> <small class="off" data-off="12"></small></button>
+      </div>
+      <div class="pay-event" id="payEvent" hidden></div>
+      <div class="pay-plans">
+        <article class="pay-card" data-plan="free">
+          <h2 data-i18n="free.t"></h2>
+          <div class="pay-price"><b data-i18n="free.p"></b></div>
+          <ul class="static-page__list"><li data-i18n="free.1"></li><li data-i18n="free.2"></li><li data-i18n="free.3"></li><li data-i18n="free.4"></li></ul>
+        </article>
+        <article class="pay-card pick" data-plan="plus">
+          <h2 data-i18n="plus.t"></h2>
+          <div class="pay-price"><s class="old"></s><b class="now"></b><small data-i18n="toman"></small></div>
+          <ul class="static-page__list"><li data-i18n="plus.1"></li><li data-i18n="plus.2"></li><li data-i18n="plus.3"></li><li data-i18n="plus.4"></li><li data-i18n="plus.5"></li></ul>
+        </article>
+        <article class="pay-card pick" data-plan="infinite">
+          <h2 data-i18n="inf.t"></h2>
+          <div class="pay-price"><s class="old"></s><b class="now"></b><small data-i18n="toman"></small></div>
+          <ul class="static-page__list"><li data-i18n="inf.1"></li><li data-i18n="inf.2"></li><li data-i18n="inf.3"></li><li data-i18n="inf.4"></li><li data-i18n="inf.5"></li></ul>
+        </article>
+      </div>
+    </section>
+    <section class="page-section pay-how">
+      <h2 data-i18n="how.t"></h2>
+      <ol class="static-page__list"><li data-i18n="how.1"></li><li data-i18n="how.2"></li><li data-i18n="how.3"></li><li data-i18n="how.4"></li></ol>
+      <label class="pay-dev"><span data-i18n="dev.l"></span><input id="devCode" dir="ltr" autocomplete="off" placeholder="XXXX-XXXX-XXXX"></label>
+      <a class="pay-mail" id="payMail" href="mailto:infinite.metronome@gmail.com" dir="ltr">infinite.metronome@gmail.com</a>
+      <p class="pay-phone"><span data-i18n="phone"></span> <a href="tel:09386708134" dir="ltr">09386708134</a></p>
+    </section>
+  </main>
+
+  <footer class="static-page__footer wrap page-section" data-i18n="footer.note"></footer>
+
+  <script>
+    window.PAGE_STRINGS = {
+      fa: {
+        'page.title': 'اشتراک‌ها و پرداخت', 'hero.title': 'اشتراک‌ها و پرداخت',
+        'hero.body': 'اپ Infinite Metronome با ۳ روز آزمایشی کامل (اینفینیت) شروع می‌شود. پس از آن نسخهٔ رایگان فعال است و برای امکانات بیشتر می‌توانید پلاس یا اینفینیت بخرید.',
+        'p.m1': 'ماهانه', 'p.m3': 'سه‌ماهه', 'p.m12': 'سالانه', 'p.off': '{0}٪ تخفیف', 'toman': 'تومان',
+        'free.t': 'رایگان', 'free.p': '۰ تومان', 'free.1': 'سرعت تا ۳۰۰', 'free.2': 'صورت میزان تا ۱۶', 'free.3': 'یک نت‌باکس', 'free.4': 'بدون فیگور و ماشین‌حساب',
+        'plus.t': 'پلاس', 'plus.1': 'سرعت تا ۷۰۰', 'plus.2': 'صورت میزان تا ۳۲', 'plus.3': 'تا ۵ نت‌باکس', 'plus.4': 'فیگور و یک سطح توپلت', 'plus.5': 'ماشین‌حساب ریتم (۵ ردیف) و پلی‌ریتم',
+        'inf.t': 'اینفینیت', 'inf.1': 'سرعت تا ۵۰۰۰ و صورت میزان تا ۵۰۰', 'inf.2': 'نت‌باکس نامحدود', 'inf.3': 'توپلت در توپلت', 'inf.4': 'همهٔ صداها، سرعت پیشرفته و تایمر', 'inf.5': 'همهٔ تب‌ها و امکانات پیشرفته',
+        'how.t': 'روش خرید',
+        'how.1': 'پلن و دورهٔ دلخواه را انتخاب کنید.',
+        'how.2': 'کد دستگاه را از صفحهٔ لایسنس اپ کپی و اینجا وارد کنید.',
+        'how.3': 'مبلغ را واریز کنید و روی ایمیل زیر بزنید؛ متن ایمیل آماده است و فقط رسید واریز را پیوست کنید.',
+        'how.4': 'لایسنس شما پس از بررسی صادر و در اپ به‌طور خودکار فعال می‌شود.',
+        'dev.l': 'کد دستگاه', 'phone': 'پشتیبانی:',
+        'mail.subj': 'خرید اشتراک {0} — {1}',
+        'mail.body': 'کد دستگاه: {0}\nپلن: {1}\nدوره: {2}\nمبلغ: {3} تومان\n\nرسید واریز پیوست شده است.',
+        'footer.note': 'تمامی پرداخت‌ها نهایی است؛ پیش از خرید مشخصات هر پلن را بررسی کنید.'
+      },
+      en: {
+        'page.title': 'Plans & payment', 'hero.title': 'Plans & payment',
+        'hero.body': 'Infinite Metronome starts with a full 3-day trial (Infinite). After that the free version is active; buy Plus or Infinite for more features.',
+        'p.m1': 'Monthly', 'p.m3': '3 months', 'p.m12': 'Yearly', 'p.off': '{0}% off', 'toman': 'Toman',
+        'free.t': 'Free', 'free.p': '0 Toman', 'free.1': 'Tempo up to 300', 'free.2': 'Time signature up to 16', 'free.3': 'One notebox', 'free.4': 'No figures or calculator',
+        'plus.t': 'Plus', 'plus.1': 'Tempo up to 700', 'plus.2': 'Time signature up to 32', 'plus.3': 'Up to 5 noteboxes', 'plus.4': 'Figures and one tuplet level', 'plus.5': 'Rhythm calculator (5 rows) and polyrhythm',
+        'inf.t': 'Infinite', 'inf.1': 'Tempo up to 5000, time signature up to 500', 'inf.2': 'Unlimited noteboxes', 'inf.3': 'Nested tuplets', 'inf.4': 'All sounds, advanced speed and timer', 'inf.5': 'All tabs and advanced features',
+        'how.t': 'How to buy',
+        'how.1': 'Choose a plan and period.',
+        'how.2': 'Copy the device code from the app\'s license screen and enter it here.',
+        'how.3': 'Pay the amount and tap the email below; the message is prefilled, just attach the receipt.',
+        'how.4': 'Your license is issued after review and activates in the app automatically.',
+        'dev.l': 'Device code', 'phone': 'Support:',
+        'mail.subj': 'Subscription {0} — {1}',
+        'mail.body': 'Device code: {0}\nPlan: {1}\nPeriod: {2}\nAmount: {3} Toman\n\nPayment receipt attached.',
+        'footer.note': 'All payments are final; please review each plan before purchasing.'
+      }
+    };
+  </script>
+  <script src="../site-shell.js"></script>
+  <script src="./payment.js"></script>
+</body>
+</html>

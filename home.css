@@ -1880,3 +1880,27 @@ body[data-theme="dark"] .tool-list__item{background:linear-gradient(135deg,rgba(
 .hero__download:hover { transform: translateY(-3px); box-shadow: 0 22px 46px rgba(34, 160, 98, .45); }
 .hero__download svg { width: 1.4em; height: 1.4em; flex: none; }
 .hero__releases { font-size: .95rem; opacity: .8; color: inherit; }
+
+.hero__brand { display:flex; justify-content:center; margin: 26px auto 6px; }
+.hero__brand img { width:96px; height:96px; filter: drop-shadow(0 14px 30px rgba(0,211,180,.35)); animation: heroBrand 3.2s ease-in-out infinite; }
+@keyframes heroBrand { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-6px) } }
+
+.carousel-slide__media.has-shot::before,.carousel-slide__media.has-shot::after{display:none}
+.carousel-slide__media.has-shot{display:grid;place-items:center;padding:18px}
+.carousel-slide__image,.platform-card__visual img{border-radius:26px;border:6px solid rgba(20,28,40,.85);box-shadow:0 24px 60px rgba(7,19,31,.25);background:#fff}
+.carousel-slide__image{display:block;height:min(480px,62svh);width:auto;max-width:100%;object-fit:cover;object-position:top}
+.platform-card__visual img{object-fit:cover!important;object-position:top!important}
+
+.home-plans{width:min(1200px,100%);margin:60px auto;padding:0 16px;text-align:center}
+.home-plans h2{font-size:clamp(1.9rem,4vw,3.4rem);margin:0 0 8px}
+.home-plans__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0}
+.home-plans__card{display:flex;flex-direction:column;gap:6px;padding:22px 16px;border-radius:22px;text-decoration:none;color:var(--txt1);background:linear-gradient(180deg,#fff,#f4fbff);border:1px solid rgba(42,155,255,.18);box-shadow:0 14px 36px rgba(11,36,30,.06);transition:transform .2s}
+.home-plans__card:hover{transform:translateY(-3px)}
+.home-plans__card b{font-size:1.35rem}.home-plans__card span{color:var(--txt2);font-size:.92rem}
+.home-plans__card.is-top{border:2px solid #21c8a8}
+body[data-theme="dark"] .home-plans__card{background:#101D25;border-color:rgba(128,214,203,.2)}
+@media (max-width:560px){.home-plans__grid{grid-template-columns:1fr}}
+@media (max-width:760px){
+  .tool-stage .platform-card{height:auto!important;grid-template-rows:auto auto auto!important}
+  .tool-stage{align-self:start;height:auto}
+}

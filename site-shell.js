@@ -520,6 +520,8 @@
     return [
       { key: 'download', href: DOWNLOAD_URL, label: 'nav.download' },
       { key: 'learns', href: ROOT + 'learns/', label: 'nav.learns' },
+      { key: 'payment', href: ROOT + 'payment/', label: 'nav.payment' },
+      { key: 'policy', href: ROOT + 'policy/', label: 'nav.policy' },
       { key: 'about', href: ROOT + 'about/', label: 'nav.about' }
     ];
   }
@@ -528,6 +530,8 @@
     const path = window.location.pathname.replace(/\/index\.html$/, '/');
     if(path.startsWith(ROOT + 'learns/')) return 'learns';
     if(path.startsWith(ROOT + 'about/')) return 'about';
+    if(path.startsWith(ROOT + 'payment/')) return 'payment';
+    if(path.startsWith(ROOT + 'policy/')) return 'policy';
     return '';
   }
 
@@ -633,6 +637,7 @@
             </button>
           </h3>
           <nav class="site-footer__links" id="siteFooterHelpLinks" aria-label="help and company">
+            <a class="site-footer__link" href="${ROOT}payment/" data-i18n="footer.products.payment">اشتراک‌ها و پرداخت</a>
             <a class="site-footer__link" href="${ROOT}policy/" data-i18n="footer.help.policy">قوانین و مقررات</a>
                         <a class="site-footer__link" href="${ROOT}about/" data-i18n="footer.help.about">درباره ما</a>
           </nav>
