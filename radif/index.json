@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "radifs": [
+  {
+   "id": "mirza",
+   "fa": "میرزاعبدالله (روایت برومند، نت‌نگاری طلایی)",
+   "en": "Mirza Abdollah (Boroumand, Talai transcription)",
+   "credit": "Radif Corpus (Kanani, O'Leary & McDermott 2025), DOI 10.5281/zenodo.15742125; Dariush Talai, Radif Analysis",
+   "license": "CC BY 4.0",
+   "file": "mirza.json"
+  },
+  {
+   "id": "karimi",
+   "fa": "محمود کریمی (ردیف آوازی)",
+   "en": "Mahmoud Karimi (vocal radif)",
+   "credit": "IRMA dataset (Shafiei & Hakam, DLfM 2025), DOI 10.1145/3748336.3748341",
+   "license": "CC BY-NC 4.0",
+   "file": "karimi.json"
+  }
+ ]
+}
